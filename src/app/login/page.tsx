@@ -37,6 +37,7 @@ export default function LoginPage() {
     }
 
     router.replace("/");
+    router.refresh();
   }
 
   return (
@@ -91,6 +92,13 @@ export default function LoginPage() {
         </form>
 
         <p className="mt-6 text-center text-sm">
+          Don't have an account?{" "}
+          <Link href="/signup" className="font-bold text-blue-600">
+            Sign Up
+          </Link>
+        </p>
+
+        <p className="mt-4 text-center text-sm">
           <Link href="/" className="font-bold text-blue-600">
             ← Back to Home
           </Link>
@@ -99,3 +107,4 @@ export default function LoginPage() {
     </main>
   );
 }
+
