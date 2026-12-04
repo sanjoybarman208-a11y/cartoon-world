@@ -19,7 +19,7 @@ export default function AdminLogin() {
     });
     setLoading(false);
     if (error) {
-      setError("ইমেইল অথবা পাসওয়ার্ড ভুল হয়েছে।");
+      setError(error.message);
       return;
     }
     router.push("/admin");
@@ -63,3 +63,4 @@ export default function AdminLogin() {
     </main>
   );
 }
+
